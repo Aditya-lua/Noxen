@@ -7,13 +7,13 @@ local DISCORD = "https://discord.gg/AcWg7RVPzw"
 local TRIES = 3
 
 local GAMES = {
-    { Name = "Sell a Million Sushi",   Loader = "c1096e7a1231f0536f076eaa0a97dbde", Places = { 125866884667103 } },
-    { Name = "Sweep the Moon",         Loader = "4e34a71592c0f5dd3def560a6bf330c3", Universe = 10772543706 },
-    { Name = "100 Days at Sea",        Loader = "b94d682bb710097ec12f796c71707c55", Places = { 139802517550914 } },
-    { Name = "Rock Cutting Simulator", Loader = "10bb1ea7f34ba4df5a384ece05dd0e93", Places = { 113742027864370 } },
-    { Name = "Throw Food For Animals", Loader = "6edcc235732b7a289fec65ed22c954d2", Places = { 120219252362013 } },
-    { Name = "Vox Seas",               Loader = "7ef8a193c27ce40b735ad05517f91793", Places = { 104067066727140 } },
-    { Name = "King Legacy",            Loader = "36f4ca7d813b52f946788fead1b77231", Universe = 1451439645 },
+    { Name = "King Legacy",            Loader = "king_legacy",            Universe = 1451439645 },
+    { Name = "Rock Cutting Simulator", Loader = "RCS",                   Places = { 113742027864370 } },
+    { Name = "Sell a Million Sushi",   Loader = "SellAMillionSushi",     Places = { 125866884667103 } },
+    { Name = "Sweep the Moon",         Loader = "SweepTheMoon",          Universe = 10772543706 },
+    { Name = "Throw Food For Animals", Loader = "TFFA",                  Places = { 120219252362013 } },
+    { Name = "Vox Seas",               Loader = "VoxSeas",               Places = { 104067066727140 } },
+    { Name = "100 Days at Sea",        Loader = "Noxen-100-Days-at-Sea", Places = { 139802517550914 } },
 }
 
 local StarterGui = game:GetService("StarterGui")
